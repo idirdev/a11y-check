@@ -1,0 +1,22 @@
+{
+  "name": "@idirdev/a11y-check",
+  "version": "1.0.0",
+  "description": "Check HTML content for accessibility issues",
+  "main": "src/index.js",
+  "author": "idirdev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/idirdev/a11y-check.git"
+  },
+  "keywords": [],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "bin": {
+    "a11y-check": "bin/cli.js"
+  }
+}
