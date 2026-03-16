@@ -18,5 +18,9 @@
   },
   "bin": {
     "a11y-check": "bin/cli.js"
+  },
+  "homepage": "https://github.com/idirdev/a11y-check",
+  "bugs": {
+    "url": "https://github.com/idirdev/a11y-check/issues"
   }
 }
